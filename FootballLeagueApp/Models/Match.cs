@@ -1,0 +1,27 @@
+﻿namespace FootballLeagueApp.Models
+{
+    public class Match
+    {
+        public int Id { get; set; }
+
+        public DateTime MatchDate { get; set; }
+
+        public int HomeTeamId { get; set; }
+        public Team HomeTeam { get; set; }
+
+        public int AwayTeamId { get; set; }
+        public Team AwayTeam { get; set; }
+
+        public int? StadiumId { get; set; }
+        public Stadium? Stadium { get; set; }
+
+        public int? RefereeId { get; set; }
+        public Referee? Referee { get; set; }
+
+        public int? HomeScore { get; set; }
+        public int? AwayScore { get; set; }
+
+        public int StatusId { get; set; }
+        public MatchStatus Status { get; set; }
+    }
+}

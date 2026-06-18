@@ -1,0 +1,48 @@
+﻿<Window x:Class="FootballLeagueApp.Views.AddEditRefereeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Судья"
+        Height="360"
+        Width="450"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Данные судьи"
+                   FontSize="22"
+                   FontWeight="Bold"
+                   Margin="0 0 0 20"/>
+
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="ФИО судьи"/>
+            <TextBox x:Name="FullNameTextBox" Height="30" Margin="0 0 0 10"/>
+
+            <TextBlock Text="Категория"/>
+            <TextBox x:Name="CategoryTextBox" Height="30" Margin="0 0 0 10"/>
+
+            <TextBlock Text="Телефон"/>
+            <TextBox x:Name="PhoneTextBox" Height="30"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0 20 0 0">
+            <Button Content="Сохранить"
+                    Width="110"
+                    Height="35"
+                    Click="SaveButton_Click"/>
+
+            <Button Content="Отмена"
+                    Width="110"
+                    Height="35"
+                    Margin="10 0 0 0"
+                    Click="CancelButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
